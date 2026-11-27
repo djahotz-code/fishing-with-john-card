@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Fishing with John">
+<meta property="og:description" content="A catch card. Swipe through it.">
+<title>Fishing with John</title>
+<style>
+
+/* Fishing with John: one small design system.
+   Palette: sky, ice, green, mint, red, rose, black, white.
+   Type: three sizes (title, body, small). Labels and buttons are capitals; names and sentences are not.
+   Spacing: steps of 8px. Frames: a full pixel frame for boxes, a 2px line with a hard shadow for controls.
+   Pixel art is always shown at a whole-number multiple of its real size. */
+@font-face { font-family: "Jersey 15"; src: url("data:font/woff2;base64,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") format("woff2"); font-display: block }
+@font-face { font-family: "Press Start 2P"; src: url("data:font/woff2;base64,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") format("woff2"); font-display: block }
+:root { color-scheme: light;
+  --sky: #B2E0F8; --ice: #D8F0FC; --green: #3DD985; --mint: #9EECC2; --red: #E43B44; --rose: #F5A3A8; --ink: #000000; --paper: #ffffff;
+  --title: 28px; --body: 20px; --small: 16px; --k: 4;
+  --font: "Jersey 15", "Courier New", monospace; --brand: "Press Start 2P", "Jersey 15", monospace;
+  --safe-t: env(safe-area-inset-top, 0px); --safe-b: env(safe-area-inset-bottom, 0px);
+  --frame-sky: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' shape-rendering='crispEdges'%3E%3Cpath fill='%23000' d='M2 0h14v18H2zM0 2h18v14H0zM1 1h16v16H1z'/%3E%3Cpath fill='%23fff' d='M2 1h14v16H2zM1 2h16v14H1z'/%3E%3Cpath fill='%23B2E0F8' d='M2 2h14v14H2z'/%3E%3Cpath fill='%23B2E0F8' d='M3 3h12v12H3z'/%3E%3C/svg%3E"); --frame-ice: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' shape-rendering='crispEdges'%3E%3Cpath fill='%23000' d='M2 0h14v18H2zM0 2h18v14H0zM1 1h16v16H1z'/%3E%3Cpath fill='%23fff' d='M2 1h14v16H2zM1 2h16v14H1z'/%3E%3Cpath fill='%23B2E0F8' d='M2 2h14v14H2z'/%3E%3Cpath fill='%23D8F0FC' d='M3 3h12v12H3z'/%3E%3C/svg%3E"); --frame-paper: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' shape-rendering='crispEdges'%3E%3Cpath fill='%23000' d='M2 0h14v18H2zM0 2h18v14H0zM1 1h16v16H1z'/%3E%3Cpath fill='%23fff' d='M2 1h14v16H2zM1 2h16v14H1z'/%3E%3Cpath fill='%23B2E0F8' d='M2 2h14v14H2z'/%3E%3Cpath fill='%23fff' d='M3 3h12v12H3z'/%3E%3C/svg%3E");
+  padding: var(--safe-t) 0 var(--safe-b) }
+@media (max-width: 391px) { :root { --k: 3 } }
+* { box-sizing: border-box; border-radius: 0; font-weight: 400; font-synthesis: none; font-variant-ligatures: none }
+body { margin: 0; background: var(--paper); color: var(--ink); font: var(--body)/1.2 var(--font); letter-spacing: .02em; padding-bottom: 60px;
+  -webkit-tap-highlight-color: transparent; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; overscroll-behavior-y: none }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: var(--safe-t); z-index: 10; background: var(--paper) }
+button, input, textarea { font: inherit; color: inherit; letter-spacing: inherit }
+input, textarea { -webkit-user-select: text; user-select: text }
+button { border: 0; background: none; padding: 0; cursor: pointer }
+:focus-visible { outline: 4px solid var(--red); outline-offset: 2px }
+[hidden] { display: none !important }
+img { max-width: 100% }
+img.px, img.pf { image-rendering: pixelated; display: block }
+img.pf { width: 32px; height: 24px; display: inline-block; vertical-align: middle }
+svg.ic { display: inline-block; vertical-align: -2px; flex: none }
+.wrap { max-width: 560px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)) }
+
+/* type */
+.sub, .note, .count, .tally, .tab, .tier span, .tiername, .sci, .form label, .facts dt, .prog, .side, .chip { font-size: var(--small) }
+.tally, .tab, .tier span, .tiername, .form label, .facts dt, .plain, .big, .chip, .catch { text-transform: uppercase }
+.note, .count, .say p, .sheet p { margin: 0 }
+
+/* boxes: the full pixel frame */
+.win, .list, .card { border: 12px solid transparent; border-image: var(--frame-ice) 6 / 12px stretch; background: var(--ice); background-clip: padding-box }
+.win { border-image-source: var(--frame-sky); background-color: var(--sky) }
+.card { border-image-source: var(--frame-paper); background-color: var(--paper) }
+
+/* controls: a 2px line and a hard shadow that presses in */
+.plain, .big, .chip, .catch, .zoom button { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 0 16px;
+  border: 2px solid var(--ink); background: var(--ice); box-shadow: 2px 2px 0 var(--ink); white-space: nowrap }
+.plain:active, .big:active, .chip:active, .catch:active, .zoom button:active { transform: translate(2px, 2px); box-shadow: none }
+.plain { width: 100% }
+.go, .chip[aria-pressed="true"] { background: var(--green) }
+.catch, .big, .danger { background: var(--red); color: var(--paper) }
+.big { min-height: 56px; width: 100%; font-size: var(--title) }
+.chip { min-height: 40px; padding: 0 12px; flex: none }
+.catch { width: 48px; padding: 0 }
+.search, .form input, .form textarea { display: block; width: 100%; min-width: 0; height: 48px; border: 2px solid var(--ink); background: var(--paper); padding: 0 12px;
+  font-size: var(--body); text-transform: none; -webkit-appearance: none; appearance: none }
+.search::placeholder, .form ::placeholder { color: var(--ink); opacity: .45 }
+.form textarea { height: auto; padding: 8px 12px; resize: none }
+
+/* header and tabs */
+.top { position: sticky; top: var(--safe-t); z-index: 9; background: var(--paper); border-bottom: 2px solid var(--ink) }
+.top .wrap { display: flex; align-items: center; gap: 8px; min-height: 56px }
+.brand { display: flex; align-items: center; gap: 8px; min-width: 0 }
+.brand.fit { flex: 1 } .brand.cardlogo { flex: none; padding: 4px 0 } .brand.fit span { overflow: visible; text-overflow: clip; padding-right: 0 }
+.brand span { font: 13px/1.3 var(--brand); text-transform: uppercase; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; padding: 2px 2px 2px 0;
+  background: var(--red); -webkit-background-clip: text; background-clip: text; color: transparent;
+  filter: drop-shadow(1px 0 0 var(--ink)) drop-shadow(-1px 0 0 var(--ink)) drop-shadow(0 1px 0 var(--ink)) drop-shadow(0 -1px 0 var(--ink)) drop-shadow(1px 1px 0 var(--ink)) }
+.brand.sub span { font: var(--title)/1.1 var(--font); text-transform: none; background: none; color: var(--ink); filter: none; padding: 0; display: flex; align-items: center; gap: 8px }
+.back { width: 40px; height: 40px; display: grid; place-items: center; margin-left: -8px; flex: none }
+.tally { margin-left: auto; white-space: nowrap; font-variant-numeric: tabular-nums }
+.tabs { position: fixed; inset: auto 0 0; z-index: 9; background: var(--ice); border-top: 2px solid var(--ink) }
+.tabs .wrap { display: grid; grid-template-columns: 1fr 1fr 1fr; padding: 0; max-width: none }
+.tab { --inset: max(0px, calc(var(--safe-b) - 14px)); height: calc(44px + var(--inset)); padding: 0; display: flex; align-items: center; justify-content: center; gap: 8px; line-height: 1 }
+.tab svg.ic { vertical-align: 0 }
+.tab + .tab { border-left: 2px solid var(--ink) }
+.tab[aria-current="page"] { background: var(--green) }
+
+/* screens */
+main { display: flex; flex-direction: column; gap: 16px; padding-block: 16px }
+.lead { margin: 0 }
+.say { padding: 4px }
+.blink { animation: blink 1s steps(1) infinite }
+@keyframes blink { 50% { opacity: 0 } }
+.chips { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; margin: 0; padding: 0 2px 2px 0 }
+.chips::-webkit-scrollbar { display: none }
+.globe { position: relative; overflow: hidden; background: var(--paper) }   /* no box: the globe itself runs from margin to margin */
+.globe canvas { display: block; width: 100%; touch-action: none }
+#globe-canvas { image-rendering: pixelated }
+#globe-labels { position: absolute; inset: 0; height: 100%; pointer-events: none }
+.zoom { position: absolute; right: 8px; bottom: 8px; display: flex; flex-direction: column; gap: 8px }
+.zoom button { width: 40px; min-height: 40px; padding: 0 }
+
+.list { display: flex; flex-direction: column }
+.list > * + *, .rows > * + * { border-top: 2px solid var(--sky) }
+/* a country: everything stays put and only the box of fish scrolls, inside its frame */
+/* the page already sits inside the notch and home-bar margins, so the pinned screen is the height left between them, and stops exactly at the top of the tab bar */
+body.pin { height: calc(100vh - var(--safe-t) - var(--safe-b)); height: calc(100dvh - var(--safe-t) - var(--safe-b)); overflow: hidden; display: flex; flex-direction: column;
+  padding-bottom: calc(46px + max(0px, var(--safe-b) - 14px) - var(--safe-b)) }
+html:has(body.pin) { overflow: hidden }
+body.pin > .top { position: relative; top: 0; flex: none }   /* nothing scrolls past it here, so it need not stick, and sticking would push it down over the picture */
+body.pin > .wrap { flex: 1; min-height: 0; width: 100% }
+body.pin main { height: 100%; gap: 12px; padding-block: 12px }
+body.pin main > * { flex: none }
+body.pin main > .fbox { flex: 1; min-height: 0 }
+.rows { display: flex; flex-direction: column; overscroll-behavior: contain; -webkit-overflow-scrolling: touch }
+.crow, .frow { display: grid; align-items: center; gap: 12px; padding: 8px 4px; text-align: left; width: 100% }
+.crow { grid-template-columns: 32px minmax(0, 1fr) auto }
+.frow { grid-template-columns: 84px minmax(0, 1fr) auto }
+.crow:active, .frow:active { background: var(--sky) }
+.frow .open { display: contents; text-align: left }
+.flag { line-height: 0 }
+.crow br { display: none }
+.nm, .sub { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap }
+.art { width: 84px; height: 44px; border: 2px solid var(--ink); overflow: hidden }
+.prog, .side { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums }
+.bar { height: 8px; width: 64px; border: 2px solid var(--ink); background: var(--paper); margin: 4px 0 0 auto }
+.bar i { display: block; height: 100%; background: var(--green) }
+.side img.pf { margin-bottom: 4px }
+.more, .empty { padding: 16px 8px; text-align: center }
+.empty b { display: block; font-size: var(--title); margin-bottom: 8px }
+.tiers { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px }
+.tier { border: 2px solid var(--ink); background: var(--tier); padding: 8px 4px; text-align: center }
+:root { --t1: var(--sky); --t2: var(--mint); --t3: var(--green) }
+.brand > svg { flex: none; filter: drop-shadow(1px 0 0 var(--ink)) drop-shadow(-1px 0 0 var(--ink)) drop-shadow(0 1px 0 var(--ink)) drop-shadow(0 -1px 0 var(--ink)) }
+.form input[type="datetime-local"] { display: flex; align-items: center; text-align: left; line-height: 44px }
+.form input::-webkit-date-and-time-value { text-align: left; margin: 0 }
+.tier b { display: block; font-size: var(--title); line-height: 1.1; font-variant-numeric: tabular-nums }
+
+/* pixel sprites sit on flat water, at 1x in lists and --k times on a card */
+.spr { --p: 1px; --w1: var(--ice); --w2: var(--sky); display: flex; align-items: center; justify-content: center; overflow: hidden; height: calc(40 * var(--p));
+  background: repeating-conic-gradient(var(--w2) 0 25%, transparent 0 50%) 0 50% / calc(2 * var(--p)) calc(2 * var(--p)) repeat-x, linear-gradient(var(--w1) 50%, var(--w2) 50%) }
+.spr.fresh { --w2: var(--mint) }
+.spr.sil { --w1: var(--paper); --w2: var(--ice) }
+.spr img, .spr canvas { width: calc(80 * var(--p)); height: calc(40 * var(--p)); max-width: none; flex: none; image-rendering: pixelated }
+.card .pic .spr { --p: calc(1px * var(--k)) }
+img.photo { display: block; object-fit: cover }
+.art img.photo { width: 80px; height: 40px }
+.card .pic img.photo { width: 100%; height: auto; max-height: 320px }
+
+/* sheets: one catch, or one kind of fish */
+.sheet { position: fixed; inset: 0; z-index: 20; background: var(--paper); overflow-y: auto; display: flex;
+  padding: calc(var(--safe-t) + 16px) max(16px, env(safe-area-inset-right, 0px)) calc(var(--safe-b) + 16px) max(16px, env(safe-area-inset-left, 0px)) }
+.sheet-in { margin: auto; width: 100%; max-width: 368px; display: flex; flex-direction: column; gap: 16px }
+.sheet p { text-align: center }
+.msg { padding: 4px; min-height: 3.6em }
+.card.flip { animation: open .32s steps(4) }
+@keyframes open { from { transform: scaleY(.1) } to { transform: none } }
+@media (prefers-reduced-motion: reduce) { .card.flip, .blink { animation: none } }
+.card .band { background: var(--sky); padding: 8px; display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; border-bottom: 2px solid var(--ink) }
+.card h2 { margin: 0; font-size: var(--title); line-height: 1; overflow-wrap: anywhere }
+.tiername { margin-bottom: 4px }
+.card .pic { border-bottom: 2px solid var(--ink) }
+.card .sci { padding: 8px 8px 0 }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; padding-right: 2px }
+.pair.inset { padding: 8px 10px 0 8px; grid-template-columns: repeat(auto-fit, minmax(0, 1fr)) }
+.form { display: flex; flex-direction: column; gap: 8px; padding: 8px 10px 10px 8px }
+.form label { display: flex; flex-direction: column; gap: 4px }
+.form .two { display: grid; grid-template-columns: 1fr 1fr; gap: 8px }
+.facts { margin: 0; padding: 8px 8px 0 }
+.facts div, .mine button { display: flex; justify-content: space-between; gap: 8px; padding: 8px 0; border-top: 2px solid var(--sky); text-align: left; width: 100% }
+.facts dd { margin: 0; text-align: right }
+.mine { display: flex; flex-direction: column; padding: 0 8px }
+.mine button:active { background: var(--ice) }
+.toast { position: fixed; left: 16px; right: 16px; bottom: calc(var(--safe-b) + 56px); z-index: 30; background: var(--sky); border: 2px solid var(--ink); box-shadow: 2px 2px 0 var(--ink); padding: 8px 12px; text-align: center }
+
+/* animations: a framed canvas, always scaled by a whole number */
+.stage { border: 2px solid var(--ink); background: var(--ice); display: flex; justify-content: center; overflow: hidden; line-height: 0 }
+.stage canvas { image-rendering: pixelated; flex: none; display: block }
+.plain canvas { image-rendering: pixelated; flex: none }
+.after { display: flex; flex-direction: column; gap: 16px }
+#moment { z-index: 25 }
+.launch { position: fixed; inset: 0; z-index: 40; background: var(--paper); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 24px; padding: 16px }
+.launch { display: block }
+.launch .stage { position: absolute; left: 16px; right: 16px; top: 50%; transform: translateY(-50%); max-width: 368px; margin: 0 auto }   /* the picture sits exactly in the middle of the screen */
+.launch h1, .launch .note { position: absolute; left: 0; right: 0; text-align: center }
+.launch h1 { top: calc(50% + 124px) } .launch .note { top: calc(50% + 160px) }
+.launch h1 { margin: 0; font: 15px/1.4 var(--brand); text-transform: uppercase; color: var(--red); text-shadow: 1px 0 0 var(--ink), -1px 0 0 var(--ink), 0 1px 0 var(--ink), 0 -1px 0 var(--ink), 1px 1px 0 var(--ink) }
+
+/* a catch's own photo, at the bottom of its card, and the photo buttons: two to a row, never three */
+.shot { border-top: 2px solid var(--ink); padding: 8px 8px 0 }
+.shot .caps { font-size: var(--small); text-transform: uppercase; margin: 0 0 4px; text-align: left }
+.gallery { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 8px }
+.ph { position: relative; grid-column: 1 / -1; border: 2px solid var(--ink); line-height: 0 }      /* landscape: the full width */
+.ph.tall { grid-column: auto }                                                                      /* portrait: half the width, so two sit side by side */
+.ph.tall:only-child { grid-column: 1 / -1; width: 62%; justify-self: center }                       /* a single portrait: narrower, centred */
+.ph img.photo { width: 100%; height: auto; max-height: none }
+.ph .catch { position: absolute; top: 6px; right: 8px; width: 36px; min-height: 36px }
+.photo-btns { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 8px; padding: 8px 10px 10px 8px }
+.photo-btns .plain { padding: 0 4px; width: auto }
+.photo-btns .wide { grid-column: 1 / -1 }
+
+/* a catch: the name box and the fish box stay at the top, the two buttons stay at the bottom, the details scroll between */
+.sheet.pinned { overflow: hidden }
+.sheet.pinned .sheet-in { margin: 0 auto; height: 100%; gap: 12px }
+.fixed-top, .fixed-bottom { display: flex; flex-direction: column; gap: 12px; flex: none }
+.scrollcard { flex: 1; min-height: 0; display: flex; flex-direction: column }
+.scroll { flex: 1; min-height: 0; overflow-y: auto }
+/* the catch card: pages side by side, one at a time, swiped through; each scrolls down on its own if it is long */
+.pager { flex: 1; min-height: 0; display: flex; overflow-x: auto; overflow-y: hidden; scroll-snap-type: x mandatory; scrollbar-width: none; overscroll-behavior-x: contain }
+.pager::-webkit-scrollbar { display: none }
+.pg { flex: none; width: 100%; scroll-snap-align: start; scroll-snap-stop: always; overflow-y: auto; padding-bottom: 8px }
+.pgt { font-size: var(--small); text-transform: uppercase; margin: 0; padding: 8px 8px 0; text-align: left }
+.pg .fishbox { border-width: 0 0 2px } .pg .ph.one { margin: 8px 8px 0; border: 2px solid var(--ink) } .pg .ph.one img.photo { width: 100%; height: auto; max-height: none }
+.dots { flex: none; display: flex; justify-content: center; border-top: 2px solid var(--ink) }
+.dots button { padding: 10px 6px } .dots i { display: block; width: 12px; height: 12px; border: 2px solid var(--ink); background: var(--ice) } .dots .on i { background: var(--ink) }
+.said { margin: 0; padding: 8px 8px 0; text-align: left !important }
+.titlebox { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; padding: 2px 4px }
+.titlebox .where { display: flex; flex-direction: column; align-items: flex-end; gap: 4px; text-align: right; flex: none; max-width: 45% }
+.favbtn { display: flex; align-items: center; justify-content: center; gap: 6px; width: 100% }
+.nm .ic { vertical-align: -2px }
+.scroll.plan { display: flex; flex-direction: column; gap: 12px; padding: 4px }
+.scroll.plan > * { flex: none }
+.scroll.plan .two > * { min-width: 0 } .scroll.plan input[type="date"] { min-width: 0; width: 100%; padding-inline: 6px } .scroll.plan .sect { text-align: left } .scroll.plan .frow .nm { white-space: normal; overflow: visible }
+.plain.wide { width: 100% }
+.titlebox h2 { margin: 0; font-size: var(--title); line-height: 1; overflow-wrap: anywhere }
+.fishbox { border: 2px solid var(--ink) }
+/* "Did you know": one fact about the fish at a time; a tap shows the next */
+.know { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; width: calc(100% - 16px); margin: 8px 8px 0; padding: 8px; border: 2px solid var(--ink); background: var(--ice); color: var(--ink); font: inherit; text-align: left; text-transform: none }
+.know:last-child { margin-bottom: 8px }
+.facts.about { padding-bottom: 8px } .facts dt { flex: none } .shot .caps { margin: 0 }
+.know-k { font-size: var(--small); text-transform: uppercase; background: var(--sky); border: 2px solid var(--ink); padding: 0 6px }
+.k-s .know-k { background: var(--mint) } .k-h .know-k { background: var(--rose) } .k-y .know-k { background: var(--paper) }
+.know-n { font-size: var(--small); text-transform: uppercase; opacity: .6 }
+.fishbox .spr { --p: calc(1px * var(--k)) }
+
+.chip img.pf { width: 16px; height: 12px; margin-right: 6px }
+/* weather on a catch: six buttons in a grid, one pressed */
+.wx { display: flex; flex-direction: column; gap: 4px; font-size: var(--small); text-transform: uppercase }
+.wxc { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; padding-right: 2px }
+.wxc .chip { padding: 0 4px; min-width: 0 }
+.verdict { font-style: normal }
+/* logbook extras: on this day, personal bests, trips, the ones that got away */
+.know.wide { width: 100%; margin: 0 }
+.sect { margin: 0; font-size: var(--small); text-transform: uppercase }
+.pb button { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 8px; align-items: center; width: 100%; padding: 8px; background: none; border: 0; color: var(--ink); font: inherit; text-align: left }
+.pb button + button { border-top: 2px solid var(--sky) }
+.pb .k { font-size: var(--small); text-transform: uppercase; min-width: 76px }
+.pb .v { text-align: right }
+.trip { display: flex; justify-content: space-between; align-items: center; gap: 8px; width: 100%; min-height: 40px; padding: 4px 8px; background: var(--ice); border: 0; color: var(--ink); font: inherit; font-size: var(--small); text-transform: uppercase; text-align: left }
+.triprow { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 8px; }
+/* the passport: one stamp for each country with a catch */
+.stamps { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px }
+/* each one is an inked stamp: an oval, a cut-cornered box or a lozenge, pressed a little unevenly, with the date in a band across the middle */
+.stamp { --line-c: var(--red); position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 5px; min-height: 168px; padding: 20px 16px; background: none; border: 0; color: var(--red); font: inherit; text-align: center; min-width: 0; outline-offset: 4px }
+.stamp.s1 { --line-c: var(--ink); color: var(--ink) } .stamp.s2 { --line-c: var(--green); color: var(--ink) }
+.stamp canvas { position: absolute; inset: 0; width: 100%; height: 100%; image-rendering: pixelated; pointer-events: none }
+.stamp > :not(canvas) { position: relative }
+.stamp .when { border-block: 2px solid var(--line-c); padding: 3px 4px 2px; align-self: stretch; margin-inline: 4px }
+.stamps > :nth-child(even) { transform: translateY(10px) }
+.stamps { padding-bottom: 10px }
+.stamp img.pf { width: 64px; height: 48px }
+.stamp b { font-weight: normal; font-size: var(--body); line-height: 1; overflow-wrap: anywhere }
+.stamp span { font-size: var(--small); text-transform: uppercase }
+
+.sheet .lost { margin: auto; padding: 16px; text-align: center }
+</style></head><body>
+<div id="sheet" class="sheet pinned"><div class="sheet-in" id="in"></div></div>
+<script>
+(function () {
+  var esc = function (t) { return String(t == null ? "" : t).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); };
+  var KNOW = { h: "History", s: "Strange but true", f: "Did you know" }, root = document.getElementById("in");
+  var pic = function (u) { return /^data:image\/(png|gif|svg\+xml)[;,]/.test(u || "") ? u : ""; };   // only pictures carried inside the link itself
+  var calm = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+  function fail() { root.innerHTML = '<p class="lost">This catch card could not be opened. Ask for the link again.</p>'; }
+  function bytes(t) { t = t.replace(/-/g, "+").replace(/_/g, "/"); var b = atob(t), a = new Uint8Array(b.length); for (var i = 0; i < b.length; i++) a[i] = b.charCodeAt(i); return a; }
+  function read() {
+    var h = location.hash.slice(1); if (!h) return Promise.reject();
+    var a = bytes(h.slice(1));
+    if (h.charAt(0) === "j") return Promise.resolve(new TextDecoder().decode(a));
+    if (h.charAt(0) !== "z" || !window.DecompressionStream) return Promise.reject();
+    return new Response(new Blob([a]).stream().pipeThrough(new DecompressionStream("deflate-raw"))).text();
+  }
+  function fitTitle() {
+    document.querySelectorAll(".brand.fit span").forEach(function (sp) {
+      var n = sp.textContent.length, avail = sp.parentNode.clientWidth - 4, size = Math.max(8, Math.floor(avail / n / 8) * 8), gap = Math.max(0, (avail - n * size) / (n - 1));
+      sp.style.fontSize = size + "px"; sp.style.letterSpacing = gap + "px"; sp.style.marginRight = -gap + "px"; });
+  }
+  // the fish swims on the spot, exactly as in the app: a slow bob and drift, with its tail swaying
+  function swim() {
+    var im = root.querySelector(".pic .spr img.px"); if (!im || calm) return;
+    var cv = document.createElement("canvas"), c = cv.getContext("2d"), t = 0; cv.width = 80; cv.height = 40; cv.setAttribute("role", "img"); cv.setAttribute("aria-label", im.alt);
+    var go = function () { t++; c.clearRect(0, 0, 80, 40); var bob = Math.round(Math.sin(t * .35)), drift = Math.round(Math.sin(t * .2));
+      for (var x = 0; x < 80; x++) { var k = x - 46, sway = k > 0 ? Math.round(Math.sin(t * .8 - k / 7) * k / 18) : 0; c.drawImage(im, x, 0, 1, 40, x + drift, bob + sway, 1, 40); } };
+    var start = function () { im.parentNode.replaceChild(cv, im); go(); setInterval(go, 125); };
+    if (im.complete && im.naturalWidth) start(); else im.onload = start;
+  }
+  function show(d) {
+    var P = (d.p || []).filter(function (p) { return p && (p.k === "fish" || p.k === "rows" || p.k === "facts"); }), fish = pic(d.f), flag = pic(d.fl);
+    var top = '<div class="brand fit cardlogo"><span>Fishing with John</span></div>' +
+      '<div class="win titlebox"><div><div class="tiername">' + esc(d.t) + "</div><h2>" + esc(d.n) + '</h2></div><div class="no">' + (flag ? '<img class="pf" src="' + flag + '" width="32" height="24" alt="">' : "") + "</div></div>";
+    var pg = P.map(function (p) {
+      var b = p.k === "fish" ? '<div class="fishbox pic"><span class="spr ' + (d.w === "fresh" || d.w === "sil" ? d.w : "salt") + '">' + (fish ? '<img class="px" src="' + fish + '" width="80" height="40" alt="Pixel drawing of ' + esc(d.n) + '">' : "") + '</span></div><div class="sci">' + esc(d.s) + '</div><p class="said verdict">' + esc(d.v) + "</p>"
+        : p.k === "rows" ? '<dl class="facts">' + (p.rows || []).map(function (r) { return "<div><dt>" + esc(r[0]) + "</dt><dd>" + esc(r[1]) + "</dd></div>"; }).join("") + "</dl>"
+        : (p.facts || []).map(function (f) { var k = KNOW[f[0]] ? f[0] : "f"; return '<div class="know k-' + k + '"><span class="know-k">' + KNOW[k] + '</span><span class="know-t">' + esc(f[1]) + "</span></div>"; }).join("");
+      return '<section class="pg" aria-label="' + esc(p.t) + '">' + (p.k === "fish" ? "" : '<p class="pgt">' + esc(p.t) + "</p>") + b + "</section>"; }).join("");
+    root.innerHTML = '<div class="fixed-top">' + top + '</div><article class="card scrollcard"><div class="pager" id="scroll">' + pg + '</div><div class="dots" id="dots">' +
+      P.map(function (p, i) { return '<button type="button" data-i="' + i + '" aria-label="' + esc(p.t) + '"' + (i ? "" : ' class="on"') + "><i></i></button>"; }).join("") + "</div></article>";
+    document.title = d.n + " · Fishing with John";
+    var pager = document.getElementById("scroll"), dots = document.getElementById("dots");
+    pager.onscroll = function () { var n = Math.round(pager.scrollLeft / pager.clientWidth); [].forEach.call(dots.children, function (b, i) { b.classList.toggle("on", i === n); }); };
+    dots.onclick = function (ev) { var b = ev.target.closest("button"); if (b) pager.scrollTo({ left: Number(b.dataset.i) * pager.clientWidth, behavior: calm ? "auto" : "smooth" }); };
+    fitTitle(); swim(); if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitTitle);
+  }
+  window.addEventListener("resize", fitTitle);
+  read().then(function (t) { show(JSON.parse(t)); }).catch(fail);
+})();
+</script>
+</body></html>
